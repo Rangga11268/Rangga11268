@@ -1,6 +1,6 @@
 {
   "username": "Rangga11268",
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "public_repos": 31,
   "languages": [
     {
@@ -34,13 +34,13 @@
       "pct": 28.0
     }
   ],
-  "total_contributions": 4011,
-  "active_days": 349,
-  "total_days": 371,
+  "total_contributions": 3973,
+  "active_days": 343,
+  "total_days": 365,
   "best_day_count": 58,
   "best_day_date": "Aug 31",
   "longest_streak": 85,
-  "current_streak": 6,
+  "current_streak": 7,
   "monthly": [
     {
       "ym": "2026-01",
@@ -100,45 +100,10 @@
     {
       "ym": "2026-12",
       "label": "Dec",
-      "count": 50
+      "count": 78
     }
   ],
   "days": [
-    {
-      "date": "2025-11-30",
-      "level": 1,
-      "count": 12
-    },
-    {
-      "date": "2025-12-01",
-      "level": 1,
-      "count": 11
-    },
-    {
-      "date": "2025-12-02",
-      "level": 1,
-      "count": 1
-    },
-    {
-      "date": "2025-12-03",
-      "level": 1,
-      "count": 4
-    },
-    {
-      "date": "2025-12-04",
-      "level": 1,
-      "count": 4
-    },
-    {
-      "date": "2025-12-05",
-      "level": 2,
-      "count": 13
-    },
-    {
-      "date": "2025-12-06",
-      "level": 2,
-      "count": 21
-    },
     {
       "date": "2025-12-07",
       "level": 1,
@@ -1956,8 +1921,13 @@
     },
     {
       "date": "2026-12-05",
+      "level": 3,
+      "count": 33
+    },
+    {
+      "date": "2026-12-06",
       "level": 1,
-      "count": 11
+      "count": 6
     }
   ]
 }
