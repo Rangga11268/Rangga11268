@@ -1,46 +1,46 @@
 {
   "username": "Rangga11268",
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "public_repos": 33,
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 6975292,
-      "pct": 23.7
+      "bytes": 6975757,
+      "pct": 23.3
+    },
+    {
+      "name": "TypeScript",
+      "bytes": 4340801,
+      "pct": 14.5
     },
     {
       "name": "HTML",
       "bytes": 4324946,
-      "pct": 14.7
-    },
-    {
-      "name": "TypeScript",
-      "bytes": 4104896,
-      "pct": 13.9
+      "pct": 14.4
     },
     {
       "name": "Python",
       "bytes": 3052723,
-      "pct": 10.4
+      "pct": 10.2
     },
     {
       "name": "PHP",
-      "bytes": 2890822,
-      "pct": 9.8
+      "bytes": 2918172,
+      "pct": 9.7
     },
     {
       "name": "Other",
-      "bytes": 8095199,
-      "pct": 27.5
+      "bytes": 8331490,
+      "pct": 27.8
     }
   ],
-  "total_contributions": 4043,
-  "active_days": 346,
-  "total_days": 368,
+  "total_contributions": 4061,
+  "active_days": 347,
+  "total_days": 369,
   "best_day_count": 58,
   "best_day_date": "Aug 31",
   "longest_streak": 85,
-  "current_streak": 10,
+  "current_streak": 11,
   "monthly": [
     {
       "ym": "2026-01",
@@ -100,7 +100,7 @@
     {
       "ym": "2026-12",
       "label": "Dec",
-      "count": 148
+      "count": 166
     }
   ],
   "days": [
@@ -1941,8 +1941,13 @@
     },
     {
       "date": "2026-12-09",
-      "level": 1,
-      "count": 12
+      "level": 2,
+      "count": 14
+    },
+    {
+      "date": "2026-12-10",
+      "level": 2,
+      "count": 16
     }
   ]
 }
